@@ -1,4 +1,3 @@
-```python
 #!/usr/bin/env python3
 import os
 import tempfile
@@ -7,10 +6,10 @@ from googleapiclient.discovery import build
 from pytube import YouTube
 from instagrapi import Client
 
-# ─── CONFIG (hard‑coded) ────────────────────────────────────────────────────
-API_KEY    = 'AIzaSyB7KGpmU2JRQ80SQUoDeeqnSkgiu311VC8'
-IG_USER    = 'kegth_group'
-IG_PASS    = 'Kegth@2004'
+# ─── CONFIG (credentials from the environment) ────────────────────────────────────────────────────
+API_KEY = os.environ["YOUTUBE_API_KEY"]
+IG_USER = os.environ["INSTAGRAM_USERNAME"]
+IG_PASS = os.environ["INSTAGRAM_PASSWORD"]
 CHANNEL_ID = 'UCjECts5K34yUPWAQ-QziZJA'
 # Path for saving Instagram session (cookie jar)
 SESSION_FN = os.path.expanduser('~/automation/ig_session.json')
@@ -74,4 +73,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-```
